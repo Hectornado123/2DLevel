@@ -10,7 +10,7 @@ public class PlatformMoveCheckpoints : MonoBehaviour
 
     void Update()
     {
-        transform.position = Vector2.MoveTowards(transform.position, moveSpot[1].position, speed);
+        transform.position = Vector2.MoveTowards(transform.position, moveSpot[i].transform.position, speed);
 
 
         if (Vector2.Distance(transform.position, moveSpot[i].position) < 0.1f)
@@ -20,6 +20,11 @@ public class PlatformMoveCheckpoints : MonoBehaviour
             {
 
                 i++;
+            }
+
+            else
+            {
+                i = 0;
             }
         }
     }
