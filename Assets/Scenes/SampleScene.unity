@@ -1573,7 +1573,7 @@ MonoBehaviour:
   - {fileID: 1011163997}
   - {fileID: 1021297890}
   - {fileID: 1351911805}
-  speed: 0.01
+  speed: 0.001
 --- !u!61 &934304945
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6832,7 +6832,7 @@ Transform:
   m_GameObject: {fileID: 1844254263}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.6785865, y: 0.35462058, z: 0}
+  m_LocalPosition: {x: -3.6785865, y: -0.929, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7120,13 +7120,17 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 5677010170681035866, guid: 173a6a9b5acefbd498d3c942802b1bf0, type: 3}
+      propertyPath: jumpSpeed
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 6186785099008320858, guid: 173a6a9b5acefbd498d3c942802b1bf0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.09
+      value: -8.1
       objectReference: {fileID: 0}
     - target: {fileID: 6186785099008320858, guid: 173a6a9b5acefbd498d3c942802b1bf0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.87
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 6186785099008320858, guid: 173a6a9b5acefbd498d3c942802b1bf0, type: 3}
       propertyPath: m_LocalPosition.z
