@@ -75,7 +75,7 @@ public class PlayerMove : MonoBehaviour
         if (collision.gameObject.CompareTag("finishFlag"))
         {
             Debug.Log("Respawn");
-            SceneManager.LoadScene(0);
+            SceneManager.LoadScene("Scene2");
         }
     }
     private void OnCollisionExit2D(Collision2D collision)
